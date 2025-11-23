@@ -1,0 +1,11 @@
+@host = http://localhost:5216
+
+###
+GET {{host}}/api/v1/empresas
+Accept: application/json
+
+###
+GET {{host}}/api/v1/vagas
+Accept: application/json
+
+###
