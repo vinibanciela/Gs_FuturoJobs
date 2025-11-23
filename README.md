@@ -438,14 +438,14 @@ Este guia descreve como rodar a solução **FuturoJobs** localmente utilizando o
 1 - Clonar a solução
 AzureRepos(https ou ssh):
 git clone https://RM558117@dev.azure.com/RM558117/Global%20Solution%202%20-%20Devops/_git/Global%20Solution%202%20-%20Devops
-ou
 git clone git@ssh.dev.azure.com:v3/RM558117/Global%20Solution%202%20-%20Devops/Global%20Solution%202%20-%20Devops
-ou
 Github:
 git clone https://github.com/vinibanciela/Gs_FuturoJobs.git
 
 2 - Abrir a solução
 cd FuturoJobs
+AzureRepos:cd Global%20Solution%202%20-%20Devops
+Github: cd Gs_FuturoJobs
 
 3 - Restaurar as dependências da solução
 dotnet restore
